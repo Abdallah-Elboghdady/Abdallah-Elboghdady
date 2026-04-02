@@ -27,12 +27,12 @@ I'm Abdallah Elboghdady, a Frontend Developer and Computer Science graduate.
 - Cabin reservation system with user-friendly interface  
 - Handles booking and availability
 - Tech: React, React Query, Tailwind, RestAPI  
-- [View Project](https://github.com/Abdallah-Elboghdady/the-wild-aosis)
+- [View Project](https://github.com/Abdallah-Elboghdady/the-wild-oasis)
 - [Live Demo](https://the-wild-oasis-six-psi.vercel.app/)
 
 ### 📊 Cabin Booking Dashboard
 - Admin dashboard For booking management 
 - It displays data in an organized and professional manner.
 - Tech: React, React Query, Styled Components, RestAPI  
-- [View Project](https://github.com/Abdallah-Elboghdady/the-wild-aosis-dashboard)
+- [View Project](https://github.com/Abdallah-Elboghdady/the-wild-oasis-dashboard)
 - [Live Demo](https://the-wild-oasis-dashboard-pi.vercel.app/)
